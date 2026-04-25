@@ -1,1 +1,1 @@
-# Setup-CCBoot-PanCafePro
+# Setup CCBoot + PanCafePro
